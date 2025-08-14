@@ -1,0 +1,30 @@
+8:25 4 9 4 9 .
+...
+X
+Tools I Use Every Day (June 202
+dev.to/this-is-learning/tools-i-use-every-d
+V
+DEV
+Create account
+Even with CLI tools or REST clients in code,
+Postman remains unmatched for exploring
+APIs fast.
+NordPass
+I'm not going to pretend I remember all my
+passwords or API keys. NordPass saves my
+sanity. Bonus: the autofill works better than I
+expected, and the cross-device sync is
+seamless.
+NordVPN
+I travel. I work from coffee shops. I deal with
+enterprise firewalls. NordVPN ensures I stay
+safe and occasionally lets me pretend I'm
+browsing from another country when I need it.
+Browsing & Dev Tools
+Where the web meets development-and
+where I often juggle tabs like a circus act.
+37
+6
+25
+<
+O

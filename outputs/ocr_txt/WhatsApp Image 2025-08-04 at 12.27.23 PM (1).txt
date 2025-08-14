@@ -1,0 +1,19 @@
+*** CONNECTING
+...
+-.......
+. . . .
+Question History
+Q: where is Azure support
+V
+Q: what are bussiness hours for support
+1
+A: In North America, business hours for support are 6:00 AM to 6:00 PM Pacific Time Monday through
+Friday, excluding holidays. Business hours and holidays vary by country/region, but business hours
+for support are typically 9:00 AM to 5:00 PM local time Monday through Friday, excluding holidays.
+Q: where is Azure support available
+1
+A: Billing and subscription management support is included for all Azure customers in markets where
+Azure is offered. Technical support is available to customers who purchased a support plan. Some
+services may not be covered in all regions immediately after general availability.
+Q: where Azure support available
+V
